@@ -1,4 +1,4 @@
-Welcome to the DecaDuino wiki!
+# Welcome to the DecaDuino wiki!
 
 The Doxygen documentation of the DecaDuino library [is available here](https://www.irit.fr/~Adrien.Van-Den-Bossche/decaduino/).
 
